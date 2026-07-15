@@ -1,0 +1,6 @@
+# Tkinter is part of Python's standard library — no pip install needed.
+# This file is included to confirm there are no external dependencies.
+# Just ensure you have Python 3.9+ installed with Tkinter support.
+#
+# On Linux, if Tkinter is missing, install it with:
+#   sudo apt install python3-tk
